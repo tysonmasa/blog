@@ -1,0 +1,11 @@
+<h1>Posts</h1>
+
+<%= link_to "New Post", new_post_path %>
+
+<div id="posts">
+  <% @posts.each do |post| %>
+    <div>
+      <%= link_to post.name, post_path(post.id)%>
+    </div>
+  <% end %>
+</div>
